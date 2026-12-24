@@ -33,20 +33,31 @@ Star schema:
 ### Executive dashboard
 ![Executive dashboard](images/executive-dashboard.png)
 
-### Expense drivers
-Expenses by cost centre category, filterable by FY2024 and FY2025.
+### Cost efficiency
+Cost efficiency by branch and department for FY2024 and FY2025.
 
 ![Expense drivers](images/expense-drivers.png)
 
 ## Findings
-- _Revenue change, 2024 to 2025: add figure_
-- _Profit change, 2024 to 2025: add figure_
-- _Main driver of margin pressure: add the expense line and how much it grew_
+Revenue grew, but the net loss almost doubled.
+
+| Line (₦ million) | FY2024 | FY2025 | Change |
+|---|---|---|---|
+| Revenue | 1,410.1 | 2,152.2 | +52.6% |
+| Cost of sales | 1,174.1 | 1,901.1 | +61.9% |
+| Gross profit | 236.0 | 251.1 | +6.4% |
+| Operating expenses | 888.7 | 1,581.9 | +78.0% |
+| Net loss | 691.1 | 1,375.4 | +99.0% |
+
+1. **Gross margin fell from 16.7% to 11.7%.** Cost of sales grew faster than revenue, so ₦742m of extra revenue added only ₦15m of gross profit.
+2. **Operating expenses drove most of the decline.** They rose by ₦693m and went from 63.0% to 73.5% of revenue.
+3. **Every branch made a loss over the two years.** Benin (-95% net margin) and Kano (-91%) had the weakest margins. Lagos Mainland had the largest loss, about ₦511m.
+4. **Supply Chain & Operations carried the most cost:** about ₦2.93bn, or 52% of total expenses across both years.
 
 ## Recommendations
-1. _Add recommendation_
-2. _Add recommendation_
-3. _Add recommendation_
+1. **Restore gross margin.** Review selling prices, discounts and supplier terms, and set a minimum gross margin for each sale or product line.
+2. **Control operating expenses.** Break down the ₦693m increase by account and cost centre, then set budgets with monthly variance reviews, starting with Supply Chain & Operations.
+3. **Review branch performance.** Prioritise Lagos Mainland for the size of its loss, and Benin and Kano for their margins. Give each branch a turnaround target and review it quarterly.
 
 ## Repository structure
 ```

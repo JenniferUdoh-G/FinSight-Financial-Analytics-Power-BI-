@@ -18,7 +18,8 @@ Star schema:
 - **Fact:** FactFinancialTransactions
 - **Dimensions:** DimAccount, DimDepartment, DimBranch, DimCostCentre, Date table (created with DAX)
 
-![Data model](images/data-model.png)
+![Data model](images/data-model.png)<img width="1210" height="491" alt="data-model png" src="https://github.com/user-attachments/assets/53f9bcc1-44bc-41ef-9aeb-520d475618c1" />
+
 
 ## Key measures
 - P&L signs are handled with a `NaturalSignMultiplier` (Revenue +1, Cost of Sales -1), verified with a check measure that returns 0.
@@ -28,16 +29,19 @@ Star schema:
 ## Report
 
 ### P&L statement
-![P&L matrix](im<img width="960" height="531" alt="Data model image" src="https://github.com/user-attachments/assets/61862d8c-1e7a-4e5a-80a4-fb0e3ce84cd1" />
-ages/pl-statement.png)
+![P&L matrix]<img width="894" height="496" alt="pl-statement png" src="https://github.com/user-attachments/assets/5b5f5ac4-ca23-4290-9960-f6294569c244" />
+
 
 ### Executive dashboard
-![Executive dashboard](images/executive-dashboard.png)
+![Executive dashboard](images/executive-dashboard.png)<img width="885" height="480" alt="executive-dashboard png" src="https://github.com/user-attachments/assets/032759d3-c53e-4ce7-8ea4-06a9f97e7fe5" />
+
 
 ### Cost efficiency
 Cost efficiency by branch and department for FY2024 and FY2025.
 
-![Expense drivers](images/expense-drivers.png)
+![Expense drivers](images/expense-drivers.png)<img width="904" height="481" alt="expense-drivers png" src="https://github.com/user-attachments/assets/37d35f35-17fc-4a19-b0e6-85756ccbe868" />
+
+
 
 ## Findings
 Revenue grew, but the net loss almost doubled.
@@ -64,7 +68,6 @@ Revenue grew, but the net loss almost doubled.
 ```
 finsight-financial-analytics/
 ├── README.md
-├── FinSight.pbix
 └── images/
 ```
 

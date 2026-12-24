@@ -28,7 +28,8 @@ Star schema:
 ## Report
 
 ### P&L statement
-![P&L matrix](images/pl-statement.png)
+![P&L matrix](im<img width="960" height="531" alt="Data model image" src="https://github.com/user-attachments/assets/61862d8c-1e7a-4e5a-80a4-fb0e3ce84cd1" />
+ages/pl-statement.png)
 
 ### Executive dashboard
 ![Executive dashboard](images/executive-dashboard.png)
